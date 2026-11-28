@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://toemrk.github.io/sitemap.xml
