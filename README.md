@@ -19,6 +19,7 @@ Official open documentation & companion formula directory for **[Theory of Every
 - [Compound Interest Calculator](https://theoryofeverything.co.in/compound-interest-calculator/)
 - [Freelance Rate Calculator](https://theoryofeverything.co.in/freelance-rate-calculator/)
 - [Percentage Calculator](https://theoryofeverything.co.in/percentage-calculator/)
+- [RBI Repo Rate 6.00% (Dec 2026): Home Loan EMI, FD vs PPF & Dec 31 ITR Guide](https://theoryofeverything.co.in/rbi-mpc-repo-rate-hike-6-percent-december-2026-emi-fd-tax-guide-india/)
 
 ### 2. Creator, YouTube, Instagram & AI Utilities
 - [AI Vedic Astrologer & 16-Varga Kundli Pro](https://theoryofeverything.co.in/ai-astrologer/)
